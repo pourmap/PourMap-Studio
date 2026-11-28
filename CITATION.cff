@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use PourMap Studio in academic research, engineering reports, or publications, please cite it using the metadata below."
+type: software
+title: "PourMap Studio"
+abstract: "Coupled Wind, Solar/Longwave Radiation, and Scalar Diffusion Multiphysics Urban CFD Software for 3D City Terrain."
+authors:
+  - name: "PourMap Studio"
+    website: "https://pourmapstudio.com"
+    email: "info@pourmapstudio.com"
+version: 1.0.0
+date-released: 2026-12-01
+url: "https://pourmapstudio.com"
+repository-code: "https://github.com/pourmap/PourMap-Studio"
+license-url: "https://pourmapstudio.com/#license"
+keywords:
+  - computational-fluid-dynamics
+  - urban-microclimate
+  - wind-simulation
+  - solar-radiation
+  - pollutant-dispersion
+  - cityjson
+  - cesium

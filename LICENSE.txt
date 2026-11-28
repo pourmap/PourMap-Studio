@@ -1,0 +1,27 @@
+POURMAP STUDIO — FREEWARE END-USER LICENSE AGREEMENT (EULA)
+Copyright (c) 2026 PourMap Studio (https://pourmapstudio.com)
+All Rights Reserved.
+
+1. GRANT OF LICENSE
+PourMap Studio ("the Software") is licensed, not sold. Subject to the terms of this Agreement, PourMap Studio grants you a non-exclusive, non-transferable, royalty-free license to download, install, and execute the compiled binary executable on Microsoft Windows workstations for personal, educational, academic research, or internal commercial engineering evaluation and design purposes.
+
+2. RESTRICTIONS ON USE
+You may NOT:
+(a) Decompile, disassemble, reverse engineer, or attempt to derive the source code, numerical solvers, algorithms, or data structures of the Software;
+(b) Modify, adapt, translate, or create derivative works based upon the Software;
+(c) Rent, lease, lend, sell, sublicense, or commercially redistribute the Software or host mirror downloads without prior written permission from PourMap Studio (info@pourmapstudio.com);
+(d) Remove or alter any copyright, trademark, or attribution notices contained within the Software or documentation.
+
+3. INTELLECTUAL PROPERTY
+All title, ownership rights, and intellectual property rights in and to the Software, its underlying computational fluid dynamics (CFD) solvers, user interface, and accompanying documentation remain the exclusive property of PourMap Studio.
+
+4. DISCLAIMER OF WARRANTIES ("AS-IS")
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, NUMERICAL ACCURACY, AND NON-INFRINGEMENT. COMPUTATIONAL FLUID DYNAMICS AND URBAN MICROCLIMATE SIMULATIONS INVOLVE PHYSICAL APPROXIMATIONS; USERS REMAIN SOLELY RESPONSIBLE FOR INDEPENDENT ENGINEERING VERIFICATION, CODE COMPLIANCE, AND PROFESSIONAL JUDGMENT.
+
+5. LIMITATION OF LIABILITY
+IN NO EVENT SHALL POURMAP STUDIO OR ITS DEVELOPERS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, WITHOUT LIMITATION, LOSS OF DATA, BUSINESS INTERRUPTION, OR STRUCTURAL/DESIGN DECISIONS) ARISING OUT OF THE USE OR INABILITY TO USE THE SOFTWARE.
+
+6. GOVERNING LAW
+This Agreement shall be governed by and construed in accordance with the laws of Japan, without regard to its conflict of law principles.
+
+Contact: support@pourmapstudio.com | Website: https://pourmapstudio.com

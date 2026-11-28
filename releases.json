@@ -1,0 +1,37 @@
+{
+  "status": "staging",
+  "latest": {
+    "version": "v1.0.0",
+    "releaseDate": "2026-12-01",
+    "exeFileName": "PourMapStudio-v1.0.0-win64.exe",
+    "downloadUrl": "https://github.com/pourmap/PourMap-Studio/releases",
+    "fileSize": "Pending Final Build",
+    "sha256": "PENDING_FINAL_BUILD_HASH_v1.0.0",
+    "zenodoDoi": ""
+  },
+  "news": [
+    {
+      "channel": "CHANNEL 01 // RELEASE",
+      "title": "Public Release Coming Soon (v1.0.0)",
+      "summary": "Final solver validation and Windows x64 single-executable packaging underway prior to public upload."
+    },
+    {
+      "channel": "CHANNEL 02 // ENGINE",
+      "title": "3D CityJSON & LiDAR Terrain",
+      "summary": "Native support for CityJSON building footprints, Cesium 3D terrain heightmaps, and LAZ point clouds."
+    },
+    {
+      "channel": "CHANNEL 03 // COMMUNITY",
+      "title": "Open Engineering Forum Live",
+      "summary": "Share simulation benchmarks, ask modeling questions, and request features on GitHub Discussions."
+    }
+  ],
+  "history": [
+    {
+      "version": "v1.0.0",
+      "date": "2026-12-01",
+      "status": "Pre-Release Staging",
+      "notes": "Initial coupled Wind, Solar/Longwave Radiation, and Scalar Diffusion urban CFD release for Windows x64."
+    }
+  ]
+}
