@@ -1,37 +1,35 @@
 {
+  "version": "1.0.0",
   "status": "staging",
-  "latest": {
-    "version": "v1.0.0",
-    "releaseDate": "2026-12-01",
-    "exeFileName": "PourMapStudio-v1.0.0-win64.exe",
-    "downloadUrl": "https://github.com/pourmap/PourMap-Studio/releases",
-    "fileSize": "Pending Final Build",
-    "sha256": "PENDING_FINAL_BUILD_HASH_v1.0.0",
-    "zenodoDoi": ""
+  "releaseDate": "2026-12-25",
+  "platform": "Windows 10 / 11 (x64)",
+  "license": "Freeware — 100% Free for Personal & Commercial Use",
+  "executable": {
+    "filename": "PourMapStudio-v1.0.0-win64.exe",
+    "downloadUrl": "https://github.com",
+    "size": "TBD",
+    "sha256": "PENDING_FINAL_BUILD_HASH_v1.0.0"
   },
+  "manual": {
+    "filename": "PourMapStudio-v1.0.0-Manual.pdf",
+    "downloadUrl": "https://github.com"
+  },
+  "doi": "PENDING_ZENODO_DOI",
   "news": [
     {
-      "channel": "CHANNEL 01 // RELEASE",
-      "title": "Public Release Coming Soon (v1.0.0)",
-      "summary": "Final solver validation and Windows x64 single-executable packaging underway prior to public upload."
+      "channel": "CHANNEL 01 // LAUNCH DATE",
+      "title": "Releasing December 25, 2026",
+      "summary": "Coupled wind, solar radiation & dispersion CFD for architects and engineers—100% free for personal and commercial projects."
     },
     {
       "channel": "CHANNEL 02 // ENGINE",
-      "title": "3D CityJSON & LiDAR Terrain",
-      "summary": "Native support for CityJSON building footprints, Cesium 3D terrain heightmaps, and LAZ point clouds."
+      "title": "3D CityJSON, OSM & LiDAR Terrain",
+      "summary": "Import real-world city blocks from CityJSON, OpenStreetMap, terrain heightmaps, and LAZ point clouds in seconds."
     },
     {
       "channel": "CHANNEL 03 // COMMUNITY",
-      "title": "Open Engineering Forum Live",
+      "title": "Open Engineering Forum",
       "summary": "Share simulation benchmarks, ask modeling questions, and request features on GitHub Discussions."
-    }
-  ],
-  "history": [
-    {
-      "version": "v1.0.0",
-      "date": "2026-12-01",
-      "status": "Pre-Release Staging",
-      "notes": "Initial coupled Wind, Solar/Longwave Radiation, and Scalar Diffusion urban CFD release for Windows x64."
     }
   ]
 }
