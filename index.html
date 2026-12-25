@@ -672,16 +672,17 @@
       </a>
 
       <nav class="nav-links">
-        <a href="#physics" data-en="Physics" data-ja="物理モデル">Physics</a>
-        <a href="#specs" data-en="Specifications" data-ja="仕様・動作環境">Specifications</a>
-        <a href="#community" data-en="Community" data-ja="コミュニティ">Community</a>
-        <a href="#cite" data-en="How to Cite" data-ja="引用方法">How to Cite</a>
-        <a href="#support" data-en="Support" data-ja="開発支援">Support</a>
+        <a href="#physics" data-en="Physics">Physics</a>
+        <a href="#specs" data-en="Specifications">Specifications</a>
+        <a href="#faq">FAQ</a>
+        <a href="#community" data-en="Community">Community</a>
+        <a href="#cite" data-en="How to Cite">How to Cite</a>
+        <a href="#support" data-en="Support">Support</a>
       </nav>
 
       <div class="nav-actions">
-        <button class="lang-btn" id="langToggle" onclick="toggleLanguage()">日本語 / EN</button>
-        <a href="#download" class="nav-dl-btn" data-en="Download" data-ja="ダウンロード">Download</a>
+        
+        <a href="#download" class="nav-dl-btn" data-en="Download">Download</a>
       </div>
     </div>
   </header>
@@ -693,10 +694,10 @@
         <div>
           <div class="status-pill">
             <span class="status-dot"></span>
-            <span id="releaseBadgeText" data-en="Public Release: December 25, 2026 — v1.0.0 (Windows x64 Single Executable)" data-ja="近日公開予定 — v1.0.0（Windows x64 単一実行ファイル）">Public Release: December 25, 2026 — v1.0.0 (Windows x64 Single Executable)</span>
+            <span id="releaseBadgeText" data-en="Public Release Coming Soon — v1.0.0 (Windows x64 Single Executable)">Public Release Coming Soon — v1.0.0 (Windows x64 Single Executable)</span>
           </div>
 
-          <div class="kicker" data-en="URBAN MICROCLIMATE & DISPERSION SOLVER" data-ja="都市微気候・拡散連成解析ソルバー">URBAN MICROCLIMATE &amp; DISPERSION SOLVER</div>
+          <div class="kicker" data-en="URBAN MICROCLIMATE & DISPERSION SOLVER">URBAN MICROCLIMATE &amp; DISPERSION SOLVER</div>
 
           <h1 data-en='Coupled <span class="c-wind">Wind</span>, <span class="c-rad">Radiation</span> &amp; <span class="c-diff">Diffusion</span> CFD in One Lightweight Executable'
               data-ja='<span class="c-wind">気流</span>・<span class="c-rad">放射</span>・<span class="c-diff">拡散</span>の連成CFDを1つの軽量実行ファイルで'>
@@ -704,14 +705,13 @@
           </h1>
 
           <p class="hero-desc"
-             data-en="Simulate urban airflow, solar &amp; longwave surface radiation, and scalar pollutant dispersion on 3D city terrain—packaged as a standalone Windows x64 freeware executable with no account or cloud lock-in."
-             data-ja="3D都市地形上の気流、日射・長波放射、およびスカラー汚染物質の拡散を高速解析。アカウント登録やクラウド契約不要のWindows x64スタンドアロン・フリーウェアとして提供します。">
+             data-en="Simulate urban airflow, solar &amp; longwave surface radiation, and scalar pollutant dispersion on 3D city terrain—packaged as a standalone Windows x64 freeware executable with no account or cloud lock-in.">
             Simulate urban airflow, solar &amp; longwave surface radiation, and scalar pollutant dispersion on 3D city terrain—packaged as a standalone Windows x64 freeware executable with no account or cloud lock-in.
           </p>
 
           <div class="hero-cta">
-            <a href="#download" class="btn-primary" data-en="Download Windows x64 (.exe)" data-ja="Windows x64 (.exe) ダウンロード">Download Windows x64 (.exe)</a>
-            <a href="https://github.com/pourmap/PourMap-Studio/discussions" target="_blank" rel="noopener" class="btn-secondary" data-en="User Discussion Forum" data-ja="ユーザーフォーラム">User Discussion Forum</a>
+            <a href="#download" class="btn-primary" data-en="Download Windows x64 (.exe)">Download Windows x64 (.exe)</a>
+            <a href="https://github.com/pourmap/PourMap-Studio/discussions" target="_blank" rel="noopener" class="btn-secondary" data-en="User Discussion Forum">User Discussion Forum</a>
           </div>
         </div>
 
@@ -761,34 +761,31 @@
     <section id="physics" class="block">
       <div class="container">
         <div class="sec-head">
-          <div class="kicker" data-en="UNIFIED SOLVER ARCHITECTURE" data-ja="統合ソルバーアーキテクチャ">UNIFIED SOLVER ARCHITECTURE</div>
-          <h2 data-en="Three Coupled Physics Modules in One Binary" data-ja="3つの連成物理モデルを単一バイナリに統合">Three Coupled Physics Modules in One Binary</h2>
+          <div class="kicker" data-en="UNIFIED SOLVER ARCHITECTURE">UNIFIED SOLVER ARCHITECTURE</div>
+          <h2 data-en="Three Coupled Physics Modules in One Binary">Three Coupled Physics Modules in One Binary</h2>
         </div>
 
         <div class="grid-3">
           <div class="mod-card mod-wind">
             <div class="mod-tag">MODULE 01 // AIRFLOW</div>
-            <h3 data-en="3D Wind &amp; Buoyant Convection" data-ja="3D都市気流・浮力対流解析">3D Wind &amp; Buoyant Convection</h3>
-            <p data-en="Solves incompressible turbulent airflow around complex building arrays with atmospheric boundary layer inflow profiles and thermal buoyancy coupling."
-               data-ja="大気境界層流入プロファイルと熱浮力連成を考慮し、複雑な建物群周辺の非圧縮性乱流気流場を解析します。">
+            <h3 data-en="3D Wind &amp; Buoyant Convection">3D Wind &amp; Buoyant Convection</h3>
+            <p data-en="Solves incompressible turbulent airflow around complex building arrays with atmospheric boundary layer inflow profiles and thermal buoyancy coupling.">
               Solves incompressible turbulent airflow around complex building arrays with atmospheric boundary layer inflow profiles and thermal buoyancy coupling.
             </p>
           </div>
 
           <div class="mod-card mod-rad">
             <div class="mod-tag">MODULE 02 // RADIATION</div>
-            <h3 data-en="Solar &amp; Longwave Radiation" data-ja="日射・長波放射熱収支解析">Solar &amp; Longwave Radiation</h3>
-            <p data-en="Computes direct/diffuse solar irradiance, ray-traced urban shading, view factors, and surface heat balance across roofs, facades, and ground pavements."
-               data-ja="直達・天空日射、レイトレーシングによる都市日影、形態係数、および屋上・外壁・地表面の熱収支を算出します。">
+            <h3 data-en="Solar &amp; Longwave Radiation">Solar &amp; Longwave Radiation</h3>
+            <p data-en="Computes direct/diffuse solar irradiance, ray-traced urban shading, view factors, and surface heat balance across roofs, facades, and ground pavements.">
               Computes direct/diffuse solar irradiance, ray-traced urban shading, view factors, and surface heat balance across roofs, facades, and ground pavements.
             </p>
           </div>
 
           <div class="mod-card mod-diff">
             <div class="mod-tag">MODULE 03 // DIFFUSION</div>
-            <h3 data-en="Scalar &amp; Species Diffusion" data-ja="スカラー・物質拡散解析">Scalar &amp; Species Diffusion</h3>
-            <p data-en="Tracks transient advection-diffusion of passive scalars, exhaust plumes, thermal humidity, and urban air pollutants directly on the solved wind field."
-               data-ja="解析された3D気流場上で、パッシブスカラー、排ガスプルーム、温湿度、都市大気汚染物質の非定常移流拡散を追跡します。">
+            <h3 data-en="Scalar &amp; Species Diffusion">Scalar &amp; Species Diffusion</h3>
+            <p data-en="Tracks transient advection-diffusion of passive scalars, exhaust plumes, thermal humidity, and urban air pollutants directly on the solved wind field.">
               Tracks transient advection-diffusion of passive scalars, exhaust plumes, thermal humidity, and urban air pollutants directly on the solved wind field.
             </p>
           </div>
@@ -800,13 +797,13 @@
     <section id="specs" class="block">
       <div class="container">
         <div class="sec-head">
-          <div class="kicker" data-en="TECHNICAL SPECIFICATIONS" data-ja="技術仕様・動作環境">TECHNICAL SPECIFICATIONS</div>
-          <h2 data-en="Geospatial Engine &amp; Workstation Requirements" data-ja="3D空間エンジンおよびワークステーション要件">Geospatial Engine &amp; Workstation Requirements</h2>
+          <div class="kicker" data-en="TECHNICAL SPECIFICATIONS">TECHNICAL SPECIFICATIONS</div>
+          <h2 data-en="Geospatial Engine &amp; Workstation Requirements">Geospatial Engine &amp; Workstation Requirements</h2>
         </div>
 
         <div class="grid-2">
           <div class="spec-box">
-            <h3 data-en="3D Geospatial &amp; Solver Capabilities" data-ja="3D空間データ・ソルバー機能">3D Geospatial &amp; Solver Capabilities</h3>
+            <h3 data-en="3D Geospatial &amp; Solver Capabilities">3D Geospatial &amp; Solver Capabilities</h3>
             <div class="spec-row"><span class="spec-k">3D Viewport Engine</span><span class="spec-v">Cesium 3D Tiles &amp; Terrain Heightmaps</span></div>
             <div class="spec-row"><span class="spec-k">Urban Geometry Formats</span><span class="spec-v">CityJSON (.city.jsonl), CityGML, 3D Meshes</span></div>
             <div class="spec-row"><span class="spec-k">Point Cloud &amp; Compression</span><span class="spec-v">LAZ / LAS (laz-rs WASM), Draco, KTX2</span></div>
@@ -814,7 +811,7 @@
           </div>
 
           <div class="spec-box">
-            <h3 data-en="Windows Workstation Requirements" data-ja="Windows 推奨動作環境">Windows Workstation Requirements</h3>
+            <h3 data-en="Windows Workstation Requirements">Windows Workstation Requirements</h3>
             <div class="spec-row"><span class="spec-k">Operating System</span><span class="spec-v">Windows 10 / Windows 11 (64-bit)</span></div>
             <div class="spec-row"><span class="spec-k">Processor (CPU)</span><span class="spec-v">4+ Cores (8+ Cores Recommended)</span></div>
             <div class="spec-row"><span class="spec-k">Memory (RAM)</span><span class="spec-v">8 GB Minimum (16–32 GB for Large Districts)</span></div>
@@ -828,8 +825,8 @@
     <section id="download" class="block">
       <div class="container">
         <div class="sec-head">
-          <div class="kicker" data-en="DIRECT DISTRIBUTION // NO LOGIN REQUIRED" data-ja="直接配布 // アカウント登録不要">DIRECT DISTRIBUTION // NO LOGIN REQUIRED</div>
-          <h2 data-en="Download PourMap Studio" data-ja="PourMap Studio ダウンロード">Download PourMap Studio</h2>
+          <div class="kicker" data-en="DIRECT DISTRIBUTION // NO LOGIN REQUIRED">DIRECT DISTRIBUTION // NO LOGIN REQUIRED</div>
+          <h2 data-en="Download PourMap Studio">Download PourMap Studio</h2>
         </div>
 
         <div class="dl-box">
@@ -851,14 +848,13 @@
           </div>
 
           <div class="hash-bar">
-            <span>SHA-256: <strong id="shaText" style="color:#e2e8f0;">PENDING_FINAL_BUILD_HASH_v1.0.0</strong></span>
+            <span>SHA-256: <strong id="shaText" style="color:#e2e8f0;">d7cd686ae3ee492d358c49368bc133a705d651f9fd6bc746c893a5617b906013</strong></span>
             <button class="mini-btn" onclick="copyText(document.getElementById('shaText').innerText, 'SHA-256 copied')">Copy SHA-256</button>
           </div>
 
           <div class="smartscreen-note">
-            <h4 data-en="Windows SmartScreen Note" data-ja="Windows SmartScreen 警告に関するご案内">Windows SmartScreen Note</h4>
-            <p data-en="Because PourMap Studio is distributed as independent freeware without a commercial EV certificate, Windows Defender SmartScreen may show an &quot;Unknown publisher&quot; prompt on initial launch. Verify the SHA-256 checksum above, then click More info → Run anyway."
-               data-ja="PourMap Studioは個人開発のフリーウェアとして配布されているため、初回起動時にWindows Defender SmartScreenの「発行元不明」警告が表示される場合があります。上記のSHA-256ハッシュ値を確認のうえ、「詳細情報」→「実行」をクリックして起動してください。">
+            <h4 data-en="Windows SmartScreen Note">Windows SmartScreen Note</h4>
+            <p data-en="Because PourMap Studio is distributed as independent freeware without a commercial EV certificate, Windows Defender SmartScreen may show an &quot;Unknown publisher&quot; prompt on initial launch. Verify the SHA-256 checksum above, then click More info → Run anyway.">
               Because PourMap Studio is distributed as independent freeware without a commercial EV certificate, Windows Defender SmartScreen may show an <em>"Unknown publisher"</em> prompt on initial launch. Verify the <strong>SHA-256 checksum</strong> above, then click <strong>More info → Run anyway</strong>.
             </p>
           </div>
@@ -867,11 +863,86 @@
     </section>
 
     <!-- Community & Contact -->
+        <!-- FAQ & Troubleshooting -->
+    <section id="faq" class="block">
+      <div class="container">
+        <div class="sec-head">
+          <div class="kicker">SUPPORT &amp; DOCUMENTATION</div>
+          <h2>Frequently Asked Questions &amp; Troubleshooting</h2>
+        </div>
+
+        <style>
+          .pm-faq-list { display: flex; flex-direction: column; gap: 12px; }
+          .pm-faq-item { background: rgba(15, 23, 42, 0.72); border: 1px solid rgba(56, 189, 248, 0.22); border-radius: 10px; overflow: hidden; }
+          .pm-faq-item summary { list-style: none; cursor: pointer; padding: 15px 18px; font-weight: 600; font-size: 0.98rem; color: #f8fafc; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+          .pm-faq-item summary::-webkit-details-marker { display: none; }
+          .pm-faq-item summary::after { content: "+"; color: #38bdf8; font-size: 1.25rem; font-weight: 700; flex-shrink: 0; }
+          .pm-faq-item[open] summary::after { content: "−"; }
+          .pm-faq-item[open] summary { border-bottom: 1px solid rgba(56, 189, 248, 0.16); color: #38bdf8; }
+          .pm-faq-ans { padding: 14px 18px; color: #cbd5e1; font-size: 0.92rem; line-height: 1.65; }
+          .pm-faq-ans ul { margin: 8px 0 0 18px; padding: 0; }
+          .pm-faq-ans li { margin-bottom: 6px; }
+          .pm-faq-ans code { background: rgba(2, 6, 23, 0.85); color: #7dd3fc; padding: 2px 6px; border-radius: 4px; font-size: 0.85rem; }
+        </style>
+
+        <div class="pm-faq-list">
+          <details class="pm-faq-item" open>
+            <summary>Q1. Do I need a cloud account or internet connection to run PourMap Studio?</summary>
+            <div class="pm-faq-ans">No account or cloud upload is required. PourMap Studio runs 100% locally on your workstation using WebAssembly and WebGL 2.0, keeping your LiDAR surveys, architectural models, and CFD simulations private on your machine. Internet access is only used if you stream online map tiles, fetch OpenStreetMap buildings, or sync live weather data.</div>
+          </details>
+
+          <details class="pm-faq-item">
+            <summary>Q2. Can I use PourMap Studio without having my own LiDAR files?</summary>
+            <div class="pm-faq-ans">Yes. Search any address or city on the map and click <strong>Sync Map Buildings &amp; GIS</strong> to load 3D OpenStreetMap buildings, streets, rivers, and trees—or build from scratch using <strong>3D Arch Studio</strong> and <strong>Vegetation &amp; Canopy</strong>, then run wind, solar, and UTCI simulations immediately.</div>
+          </details>
+
+          <details class="pm-faq-item">
+            <summary>Q3. Windows SmartScreen displays "Windows protected your PC — Unknown publisher" on launch.</summary>
+            <div class="pm-faq-ans">Because PourMap Studio is distributed as independent freeware without a commercial EV code-signing certificate, Windows SmartScreen displays an Unknown Publisher notice on initial launch:
+              <ul>
+                <li>Verify the download integrity in PowerShell using <code>Get-FileHash ".\PourMap Setup 1.0.0.exe" -Algorithm SHA256</code> and match it against the SHA-256 checksum on this page.</li>
+                <li>Click <strong>More info</strong> on the SmartScreen dialog, then click <strong>Run anyway</strong>.</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="pm-faq-item">
+            <summary>Q4. Why is the 3D globe blank, black, or running slowly on my laptop?</summary>
+            <div class="pm-faq-ans">PourMap Studio requires hardware-accelerated WebGL 2.0 (DirectX 11+):
+              <ul>
+                <li><strong>Hybrid Laptop Graphics (NVIDIA / AMD):</strong> Open <strong>Windows Settings → System → Display → Graphics</strong>, add <code>PourMap.exe</code>, and set it to <strong>High Performance</strong>.</li>
+                <li><strong>GPU Drivers:</strong> Ensure your NVIDIA, AMD, or Intel graphics drivers are up to date.</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="pm-faq-item">
+            <summary>Q5. When loading a large .las or .laz file, the status reaches READY before 3D buildings appear.</summary>
+            <div class="pm-faq-ans">Multi-million-point LiDAR files are processed in stages so Windows never flags the app as unresponsive. Once the initial decompression pass completes (<code>READY</code>), click <strong>Decode &amp; Render LiDAR</strong> again to finish terrain ground filtering, building extrusion, and canopy clustering.</div>
+          </details>
+
+          <details class="pm-faq-item">
+            <summary>Q6. My LiDAR or GIS file loads in the ocean (0°N, 0°E) or in the wrong city.</summary>
+            <div class="pm-faq-ans">PourMap automatically converts <strong>WGS84 (EPSG:4326)</strong>, <strong>UTM</strong>, <strong>US State Plane</strong>, and <strong>Japan Plane Rectangular CS (EPSG:6669–6687)</strong>. If your file uses an unreferenced local grid without EPSG metadata, enter the Source EPSG code in the File Inspection card before decoding, or pan the 3D map to your project site first.</div>
+          </details>
+
+          <details class="pm-faq-item">
+            <summary>Q7. How can I speed up the CFD solver or avoid boundary wind spikes?</summary>
+            <div class="pm-faq-ans">Use the <strong>CFD Study Area Selection</strong> polygon tool (Straight Polygon or Curved Spline → Close Polygon) in <strong>CFD &amp; Microclimate</strong> to clip the 220 × 220 solver mesh strictly to your project parcel instead of simulating an entire city district.</div>
+          </details>
+
+          <details class="pm-faq-item">
+            <summary>Q8. What file formats can I export for engineering reports, CAD, and GIS?</summary>
+            <div class="pm-faq-ans">Export formatted Word (<code>.doc</code>) and Excel (<code>.xlsx</code> / <code>.csv</code>) reports with Lawson pedestrian wind comfort and UTCI metrics, watermark-free high-DPI <code>.png</code> contour plates, 24-hour <code>.webm</code> simulation videos, and WGS84 <code>.geojson</code> layers for QGIS, ArcGIS Pro, and Rhino/Grasshopper.</div>
+          </details>
+        </div>
+      </div>
+    </section>
     <section id="community" class="block">
       <div class="container">
         <div class="sec-head">
-          <div class="kicker" data-en="COMMUNITY &amp; TECHNICAL CONTACT" data-ja="コミュニティ・技術サポート">COMMUNITY &amp; TECHNICAL CONTACT</div>
-          <h2 data-en="User Forum &amp; Engineering Support" data-ja="ユーザーフォーラムおよび技術お問い合わせ">User Forum &amp; Engineering Support</h2>
+          <div class="kicker" data-en="COMMUNITY &amp; TECHNICAL CONTACT">COMMUNITY &amp; TECHNICAL CONTACT</div>
+          <h2 data-en="User Forum &amp; Engineering Support">User Forum &amp; Engineering Support</h2>
         </div>
 
         <div class="spec-box">
@@ -898,8 +969,8 @@
     <section id="cite" class="block">
       <div class="container">
         <div class="sec-head">
-          <div class="kicker" data-en="ACADEMIC &amp; ENGINEERING CITATION" data-ja="学術論文・技術レポートでの引用">ACADEMIC &amp; ENGINEERING CITATION</div>
-          <h2 data-en="How to Cite PourMap Studio" data-ja="PourMap Studio の引用方法">How to Cite PourMap Studio</h2>
+          <div class="kicker" data-en="ACADEMIC &amp; ENGINEERING CITATION">ACADEMIC &amp; ENGINEERING CITATION</div>
+          <h2 data-en="How to Cite PourMap Studio">How to Cite PourMap Studio</h2>
         </div>
 
         <div class="spec-box">
@@ -924,8 +995,8 @@
     <section id="support" class="block">
       <div class="container">
         <div class="sec-head">
-          <div class="kicker" data-en="VOLUNTARY DEVELOPER SUPPORT" data-ja="開発継続への任意サポート">VOLUNTARY DEVELOPER SUPPORT</div>
-          <h2 data-en="Support Ongoing Solver Development" data-ja="ソルバー開発へのご支援">Support Ongoing Solver Development</h2>
+          <div class="kicker" data-en="VOLUNTARY DEVELOPER SUPPORT">VOLUNTARY DEVELOPER SUPPORT</div>
+          <h2 data-en="Support Ongoing Solver Development">Support Ongoing Solver Development</h2>
         </div>
 
         <div class="spec-box">
@@ -949,8 +1020,8 @@
     <section id="license" class="block">
       <div class="container">
         <div class="sec-head">
-          <div class="kicker" data-en="FREEWARE END-USER LICENSE" data-ja="フリーウェア使用許諾契約">FREEWARE END-USER LICENSE</div>
-          <h2 data-en="License &amp; Engineering Disclaimer" data-ja="ライセンスおよび免責事項">License &amp; Engineering Disclaimer</h2>
+          <div class="kicker" data-en="FREEWARE END-USER LICENSE">FREEWARE END-USER LICENSE</div>
+          <h2 data-en="License &amp; Engineering Disclaimer">License &amp; Engineering Disclaimer</h2>
         </div>
 
         <div class="spec-box">
