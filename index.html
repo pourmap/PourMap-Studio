@@ -715,22 +715,18 @@
           </div>
         </div>
 
-        <!-- Original ENV_PREVIEW // SOLVER FIELD -->
+        <!-- Live Workflow Demo Video -->
         <div class="viewport-card">
           <div class="viewport-bar">
-            <span class="viewport-tag">ENV_PREVIEW // SOLVER FIELD</span>
-            <div class="mode-tabs">
-              <button class="mode-btn active" data-mode="wind" onclick="setMode('wind')">Wind</button>
-              <button class="mode-btn" data-mode="radiation" onclick="setMode('radiation')">Radiation</button>
-              <button class="mode-btn" data-mode="diffusion" onclick="setMode('diffusion')">Diffusion</button>
-            </div>
+            <span class="viewport-tag">WORKFLOW DEMO // POURMAP STUDIO v1.0.0</span>
           </div>
-          <div class="canvas-wrap">
-            <canvas id="solverCanvas"></canvas>
+          <div class="canvas-wrap" style="padding:0; background:#040916;">
+            <video controls autoplay muted loop playsinline preload="metadata" style="width:100%; height:100%; object-fit:cover; display:block;">
+              <source src="Video.mp4" type="video/mp4" />
+            </video>
           </div>
           <div class="viewport-footer">
-            <span id="viewportCaption">Velocity Streamlines &amp; Wake Vortices (U_ref = 5.0 m/s)</span>
-            <div class="colorbar" title="Normalized Field Intensity"></div>
+            <span>3D LiDAR, Architectural Massing &amp; Microclimate CFD</span>
           </div>
         </div>
       </div>
