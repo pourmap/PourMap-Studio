@@ -1,9 +1,9 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PourMap Studio 窶・Multiphysics Urban CFD</title>
+  <title>PourMap Studio —Multiphysics Urban CFD</title>
   <meta name="description" content="Coupled Wind, Radiation, and Diffusion CFD in one standalone Windows x64 executable. No account or cloud lock-in." />
   <link rel="icon" type="image/png" href="logo.png" />
   <style>
@@ -694,7 +694,7 @@
         <div>
           <div class="status-pill">
             <span class="status-dot"></span>
-            <span id="releaseBadgeText" data-en="Official Release Now Available 窶・v1.0.0 (Windows x64 Freeware)">Official Release Now Available 窶・v1.0.0 (Windows x64 Freeware)</span>
+            <span id="releaseBadgeText" data-en="Official Release Now Available —v1.0.0 (Windows x64 Freeware)">Official Release Now Available —v1.0.0 (Windows x64 Freeware)</span>
           </div>
 
           <div class="kicker" data-en="URBAN MICROCLIMATE & DISPERSION SOLVER">URBAN MICROCLIMATE &amp; DISPERSION SOLVER</div>
@@ -810,7 +810,7 @@
             <h3 data-en="Windows Workstation Requirements">Windows Workstation Requirements</h3>
             <div class="spec-row"><span class="spec-k">Operating System</span><span class="spec-v">Windows 10 / Windows 11 (64-bit)</span></div>
             <div class="spec-row"><span class="spec-k">Processor (CPU)</span><span class="spec-v">4+ Cores (8+ Cores Recommended)</span></div>
-            <div class="spec-row"><span class="spec-k">Memory (RAM)</span><span class="spec-v">8 GB Minimum (16窶・2 GB for Large Districts)</span></div>
+            <div class="spec-row"><span class="spec-k">Memory (RAM)</span><span class="spec-v">8 GB Minimum (16—2 GB for Large Districts)</span></div>
             <div class="spec-row"><span class="spec-k">Graphics (GPU)</span><span class="spec-v">WebGL 2.0 / DirectX 11+ Compatible GPU</span></div>
           </div>
         </div>
@@ -830,14 +830,14 @@
             <div>
               <h3 id="dlTitle">PourMap Studio v1.0.0 (Windows x64)</h3>
               <p id="dlDesc" style="color: var(--text-muted); font-size: 0.9rem; margin-top: 4px;">
-                Pre-release staging build. The standalone executable and User Manual PDF will be attached here upon final validation窶馬o account or registration required.
+                Pre-release staging build. The standalone executable and User Manual PDF will be attached here upon final validation—noo account or registration required.
               </p>
             </div>
             <div style="display:flex; flex-wrap:wrap; gap:10px;">
-              <a id="primaryDlBtn" href="" target="_blank" rel="noopener" class="btn-primary" onclick="trackDownload()">
+              <a id="primaryDlBtn" href="https://github.com/pourmap/PourMap-Studio/releases/download/v1.0.0/PourMap.Setup.1.0.0.exe" target="_blank" rel="noopener" class="btn-primary" onclick="trackDownload()">
                 Download PourMap Setup 1.0.0.exe (155.4 MB)
               </a>
-              <a href="" download="PourMap_v1.0.0_User_Manual.pdf" target="_blank" rel="noopener" class="btn-secondary">
+              <a href="https://github.com/pourmap/PourMap-Studio/releases/download/v1.0.0/PourMap_v1.0.0_User_Manual.pdf" download="PourMap_v1.0.0_User_Manual.pdf" target="_blank" rel="noopener" class="btn-secondary">
                 Download User Manual (PDF)
               </a>
               <a href="https://github.com/pourmap/PourMap-Studio/discussions" target="_blank" rel="noopener" class="btn-secondary">
@@ -896,7 +896,7 @@
           </details>
 
           <details class="pm-faq-item">
-            <summary>Q3. Windows SmartScreen displays "Windows protected your PC 窶・Unknown publisher" on launch.</summary>
+            <summary>Q3. Windows SmartScreen displays "Windows protected your PC —Unknown publisher" on launch.</summary>
             <div class="pm-faq-ans">Because PourMap Studio is distributed as independent freeware without a commercial EV code-signing certificate, Windows SmartScreen displays an Unknown Publisher notice on initial launch:
               <ul>
                 <li>Verify the download integrity in PowerShell using <code>Get-FileHash ".\PourMap Setup 1.0.0.exe" -Algorithm SHA256</code> and match it against the SHA-256 checksum on this page.</li>
@@ -922,7 +922,7 @@
 
           <details class="pm-faq-item">
             <summary>Q6. My LiDAR or GIS file loads in the ocean (0ﾂｰN, 0ﾂｰE) or in the wrong city.</summary>
-            <div class="pm-faq-ans">PourMap automatically converts <strong>WGS84 (EPSG:4326)</strong>, <strong>UTM</strong>, <strong>US State Plane</strong>, and <strong>Japan Plane Rectangular CS (EPSG:6669窶・687)</strong>. If your file uses an unreferenced local grid without EPSG metadata, enter the Source EPSG code in the File Inspection card before decoding, or pan the 3D map to your project site first.</div>
+            <div class="pm-faq-ans">PourMap automatically converts <strong>WGS84 (EPSG:4326)</strong>, <strong>UTM</strong>, <strong>US State Plane</strong>, and <strong>Japan Plane Rectangular CS (EPSG:6669—687)</strong>. If your file uses an unreferenced local grid without EPSG metadata, enter the Source EPSG code in the File Inspection card before decoding, or pan the 3D map to your project site first.</div>
           </details>
 
           <details class="pm-faq-item">
@@ -1270,9 +1270,9 @@
         setCite('bibtex', document.querySelector('.cite-tab.active'));
 
         if (L.status === 'live' && L.downloadUrl) {
-          document.getElementById('releaseBadgeText').innerText = `Latest Release: ${L.version} (Windows x64 Single Executable 窶・No Account Required)`;
+          document.getElementById('releaseBadgeText').innerText = `Latest Release: ${L.version} (Windows x64 Single Executable —No Account Required)`;
           document.getElementById('dlTitle').innerText = `PourMap Studio ${L.version} (Windows x64)`;
-          document.getElementById('dlDesc').innerText = `Standalone executable (${L.exeFileName}, ${L.fileSize}) 窶・released ${L.releaseDate}.`;
+          document.getElementById('dlDesc').innerText = `Standalone executable (${L.exeFileName}, ${L.fileSize}) —released ${L.releaseDate}.`;
           const btn = document.getElementById('primaryDlBtn');
           btn.href = L.downloadUrl;
           btn.innerText = `Download ${L.exeFileName} (${L.fileSize})`;
