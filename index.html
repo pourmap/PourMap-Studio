@@ -1283,6 +1283,59 @@
       })
       .catch(() => {});
   </script>
+<script id="pourmap-unified-fix">
+(function() {
+  const formats = {
+    bibtex: "@software{PourMapStudio2026,\n  author  = {PourMap Studio},\n  title   = {PourMap Studio: Coupled Wind, Radiation, and Diffusion Urban CFD},\n  year    = {2026},\n  version = {1.0.0},\n  url     = {https://pourmapstudio.com}\n}",
+    apa: "PourMap Studio. (2026). PourMap Studio: Coupled Wind, Radiation, and Diffusion Urban CFD (Version 1.0.0) [Computer software]. https://pourmapstudio.com",
+    cff: "cff-version: 1.2.0\nmessage: \"If you use this software, please cite it as below.\"\nauthors:\n  - name: \"PourMap Studio\"\ntitle: \"PourMap Studio: Coupled Wind, Radiation, and Diffusion Urban CFD\"\nversion: 1.0.0\ndate-released: 2026-01-01\nurl: \"https://pourmapstudio.com\""
+  };
+  let selected = "bibtex";
+
+  function copyStr(val, el) {
+    const prev = el.textContent;
+    const ta = document.createElement("textarea");
+    ta.value = val;
+    ta.style.position = "fixed";
+    ta.style.left = "-9999px";
+    document.body.appendChild(ta);
+    ta.select();
+    document.execCommand("copy");
+    document.body.removeChild(ta);
+    if (navigator.clipboard) navigator.clipboard.writeText(val).catch(() => {});
+    el.textContent = "Copied!";
+    setTimeout(() => { el.textContent = prev; }, 1800);
+  }
+
+  document.addEventListener("click", (e) => {
+    const tab = e.target.closest(".cite-tab");
+    if (tab) {
+      e.preventDefault();
+      e.stopImmediatePropagation();
+      const label = tab.textContent.trim();
+      selected = label === "BibTeX" ? "bibtex" : (label === "APA / Text" ? "apa" : "cff");
+      document.querySelectorAll(".cite-tab").forEach(t => t.classList.toggle("active", t === tab));
+      const box = tab.closest(".spec-box")?.querySelector("pre, code");
+      if (box) box.textContent = formats[selected];
+      copyStr(formats[selected], tab);
+      return;
+    }
+
+    const btn = e.target.closest("button, a");
+    if (!btn) return;
+    const txt = btn.textContent.trim();
+    if (txt.includes("Copy Citation")) {
+      e.preventDefault();
+      e.stopImmediatePropagation();
+      copyStr(formats[selected], btn);
+    } else if (txt.includes("Copy SHA-256")) {
+      e.preventDefault();
+      e.stopImmediatePropagation();
+      copyStr("d7cd686ae3ee492d358c49368bc133a705d651f9fd6bc746c893a5617b906013", btn);
+    }
+  }, true);
+})();
+</script>
 </body>
 </html>
 
