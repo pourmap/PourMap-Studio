@@ -1324,7 +1324,7 @@
     const btn = e.target.closest("button, a");
     if (!btn) return;
     const txt = btn.textContent.trim();
-    if (txt.includes("Copy Citation")) {
+    if(txt.includes("Copy Full EULA")){e.preventDefault();const u=btn.closest("section,div")?.querySelector("ul");copyStr(u?u.innerText.trim():"Free Use: Royalty-free...",btn);return;}if(txt.includes("support@pourmapstudio.com")||txt.includes("info@pourmapstudio.com")||txt.includes("Sponsorship")){e.preventDefault();const m=txt.includes("support@")?"support@pourmapstudio.com":"info@pourmapstudio.com";copyStr(m,btn);location.href="mailto:"+m;return;}if (txt.includes("Copy Citation")) {
       e.preventDefault();
       e.stopImmediatePropagation();
       copyStr(formats[selected], btn);
